@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zander.exe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="lockScreen">
+  <input type="password" id="sitePass" placeholder="Enter access key">
+  <button onclick="unlockSite()">ENTER</button>
+</div>
+
+<canvas id="particles"></canvas>
+
+<div id="terminal"></div>
+
+<div class="card hidden" id="mainCard">
+  <img id="avatar">
+  <h2 id="username" class="glitch">Loading...</h2>
+
+  <div class="status">
+    <span id="dot"></span>
+    <span id="statusText"></span>
+  </div>
+
+  <div class="bubble" id="customStatus"></div>
+  <div id="spotify"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
